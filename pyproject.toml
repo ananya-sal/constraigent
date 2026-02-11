@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Teams 1:1 meeting assistant for capturing organizational constraints"
 requires-python = ">=3.11"
 dependencies = [
+    "email-validator>=2.0",
     "fastapi>=0.110,<1",
     "uvicorn[standard]>=0.29,<1",
     "pydantic>=2.7,<3",
